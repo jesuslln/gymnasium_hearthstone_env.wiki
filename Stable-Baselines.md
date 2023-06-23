@@ -1,10 +1,10 @@
 # Stable baselines installation
-Stable baselines is not up to date with gymnasium. It still uses gym (An old version). But no worries, to apply stable baselines we have uploaded the library with the necessary changes. The changes to be up to date with gymnasium involve the calls and imports in all the project. There is also one function that can give errors with the observation space.
+You might encounter an error _(num classes bigger than obs space)_ when using the environment with large amounts of steps.
 
 
-The easiest way to make this work is to install stable baselines, and then change the project with the code provided in the repository. If you have installed the requirements already, you should now get them installed.
+The easiest way to make this work is to install stable baselines, and then change the file preprocesing.py with the one provided in the repository.
 
-
+## Finding your instalation of Stable Baselines 3
 Then to find your packages you can use the following code.
 
 `import site`
@@ -17,5 +17,8 @@ _C:\Users\my_user\anaconda3\envs\env_gym-hearthstone_
 
 _C:\Users\my_user\anaconda3\envs\env_gym-hearthstone\lib\site-packages_
 
+You have to go inside the folder named ./common and change the preprocessing.py file. The full path will be something like:
+
+_C:\Users\my_user\anaconda3\envs\env_gym-hearthstone\Lib\site-packages\stable_baselines3\common_
 
 And finally, you just need to change the stable baselines folder for the one provided.
