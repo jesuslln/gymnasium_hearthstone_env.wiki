@@ -2,7 +2,7 @@
 You might encounter an error _(num classes bigger than obs space)_ when using the environment with large amounts of steps.
 
 
-The easiest way to make this work is to install stable baselines, and then change the file preprocesing.py with the one provided in the repository.
+The easiest way to make this work is to install stable baselines, and then change the file _preprocesing.py_ with the one provided in the repository.
 
 ## Finding your instalation of Stable Baselines 3
 Then to find your packages you can use the following code.
