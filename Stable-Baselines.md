@@ -17,8 +17,9 @@ _C:\Users\my_user\anaconda3\envs\env_gym-hearthstone_
 
 _C:\Users\my_user\anaconda3\envs\env_gym-hearthstone\lib\site-packages_
 
-You have to go inside the folder named ./common and change the preprocessing.py file. The full path will be something like:
+You have to go inside the folder named ./common and change the preprocessing.py file. 
+
+The full path will be something like:
 
 _C:\Users\my_user\anaconda3\envs\env_gym-hearthstone\Lib\site-packages\stable_baselines3\common_
 
-And finally, you just need to change the stable baselines folder for the one provided.
