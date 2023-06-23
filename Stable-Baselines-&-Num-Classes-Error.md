@@ -23,3 +23,7 @@ The full path will be something like:
 
 _C:\Users\my_user\anaconda3\envs\env_gym-hearthstone\Lib\site-packages\stable_baselines3\common_
 
+
+If you are interested in looking at them the changes are in the preprocess_obs() function.
+
+You can see the original code [here](https://github.com/DLR-RM/stable-baselines3/blob/master/stable_baselines3/common/preprocessing.py)
