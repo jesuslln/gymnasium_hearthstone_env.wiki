@@ -8,5 +8,5 @@ Here a will explain how the environment works and how to use it. In the future I
 
 ## In this documentation you will find the following topics:
 * [Arguments](https://github.com/jesuslln/gymnasium_hearthstone_env/wiki/Arguments)
-* [Observation & Action Space](https://github.com/jesuslln/gymnasium_hearthstone_env/wiki/Observation & Action Space)
+* [Observation & Action Space](https://github.com/jesuslln/gymnasium_hearthstone_env/wiki/Observation-&-Action-space)
 * Stable Baselines
