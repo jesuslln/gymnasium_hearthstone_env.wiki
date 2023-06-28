@@ -5,7 +5,7 @@ In this page you will find all the possible arguments that can be used at the mo
 -	random
 -	type
 
-Here you can choose the type of action space you want to use. Further explanation in action & obserpation space page.
+Here you can choose the type of action space you want to use. Further explanation in action & obserpation space [page](https://github.com/jesuslln/gymnasium_hearthstone_env/wiki/Observation-&-Action-space).
 ## reward_mode
 -	simple
 -	penalize
