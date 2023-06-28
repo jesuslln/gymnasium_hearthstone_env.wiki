@@ -29,4 +29,4 @@ The observation space is also quite big. It is a python dictionary with around 3
 -	Buffs and stats of the cards.
 -	Whether the minions and the hero can attack.
 
-Link to the Observation Space here.
+Link to the Observation Space [here](https://github.com/jesuslln/gymnasium_hearthstone_env/wiki/Arguments).
