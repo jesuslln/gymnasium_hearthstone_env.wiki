@@ -1,4 +1,4 @@
-# Welcome to the gymnasium_hearthstone_env wiki!
+# Welcome to the Environment wiki!
 
 Here a will explain how the environment works and how to use it. In the future I will expand it to explain the hearthstone simulator in depth. To start with two questions:
 
