@@ -7,6 +7,6 @@ Here a will explain how the environment works and how to use it. In the future I
 
 
 ## In this documentation you will find the following topics:
-* Arguments
+* 
 * Observation & Action space
 * Stable Baselines
