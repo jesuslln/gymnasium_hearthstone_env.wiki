@@ -19,7 +19,7 @@ This agent chooses a set. Then the environment executes a random action from tha
 ## Around 900 actions
 This action space is still in development. But with this action space there will be an action that will be mapped with every way to interact with the environment.
 
-You can find an approximate way of how it will look like here.
+You can find an approximate way of how it will look like [here](https://github.com/jesuslln/gymnasium_hearthstone_env/blob/main/runs/action_space_description.txt).
 
 # Observation Space
 The observation space is also quite big. It is a python dictionary with around 360 keys. Each of these keys is a discrete action space. To make a sum up it contains the following:
@@ -29,4 +29,4 @@ The observation space is also quite big. It is a python dictionary with around 3
 -	Buffs and stats of the cards.
 -	Whether the minions and the hero can attack.
 
-Link to the Observation Space [here](https://github.com/jesuslln/gymnasium_hearthstone_env/wiki/Arguments).
+Link to the Observation Space [here](https://github.com/jesuslln/gymnasium_hearthstone_env/blob/main/runs/obs_space_description.txt).
